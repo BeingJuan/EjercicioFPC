@@ -28,10 +28,21 @@ public class Equipo {
         return nombre;
     }
 
+    
     public void mostrarInfo() {
         System.out.println("Equipo: " + nombre);
         System.out.println("PG: " + pg + ", PE: " + pe + ", PP: " + pp + ", PJ: " + pj);
         System.out.println("Puntos: " + calcularPuntos());
     }
+     public String getInfo() {
+        return "Equipo: " + nombre +
+               " | PG: " + pg +
+               " | PE: " + pe +
+               " | PP: " + pp +
+               " | PJ: " + pj +
+               " | Puntos: " + calcularPuntos();
+     }
 }
+
+
 

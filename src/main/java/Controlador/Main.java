@@ -13,20 +13,22 @@ public class Main {
 
         LogicaDima liga = new LogicaDima();
 
-        liga.agregarEquipo(new Equipo("America", 5, 2, 1));
-        liga.agregarEquipo(new Equipo("Cali", 4, 3, 1));
-        liga.agregarEquipo(new Equipo("Nacional", 5, 2, 1));
+        liga.agregarEquipo(new Equipo("America de Cali", 5, 2, 1));
+        liga.agregarEquipo(new Equipo("Deportivo Cali", 4, 3, 1));
+        liga.agregarEquipo(new Equipo("Atletico Nacional", 5, 2, 1));
 
         
-        liga.agregarEquipo(new EquipoInternacional("Boca", 6, 1, 1, "Argentina"));
+        liga.mostrarEquipos();
 
+        System.out.println("\n--- Mayor puntaje ---");
         liga.mostrarMayorPuntaje();
 
-        System.out.println("\nBuscar equipo:");
+        System.out.println("\n--- Buscar equipo ---");
         liga.buscarEquipo("Cali");
 
-        System.out.println("\nEquipos con mayor puntaje:");
+        System.out.println("\n--- Equipos con mayor puntaje ---");
         liga.equiposConMayorPuntaje();
     }
 }
+
 

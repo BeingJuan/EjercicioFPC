@@ -9,7 +9,6 @@ import java.util.ArrayList;
  * @author JuanA
  */
 public class LogicaDima {
-    
     private ArrayList<Equipo> equipos;
 
     public LogicaDima() {
@@ -18,6 +17,14 @@ public class LogicaDima {
 
     public void agregarEquipo(Equipo e) {
         equipos.add(e);
+    }
+
+    
+    public void mostrarEquipos() {
+        System.out.println("=== LISTA DE EQUIPOS ===");
+        for (Equipo e : equipos) {
+            System.out.println(e.getInfo());
+        }
     }
 
     public void mostrarMayorPuntaje() {
@@ -35,7 +42,7 @@ public class LogicaDima {
     public void buscarEquipo(String nombre) {
         for (Equipo e : equipos) {
             if (e.getNombre().equalsIgnoreCase(nombre)) {
-                e.mostrarInfo();
+                System.out.println(e.getInfo());
                 return;
             }
         }
@@ -59,7 +66,6 @@ public class LogicaDima {
             }
         }
 
-        System.out.println("Cantidad de equipos con mayor puntaje: " + contador);
+        System.out.println("Cantidad: " + contador);
     }
 }
-
